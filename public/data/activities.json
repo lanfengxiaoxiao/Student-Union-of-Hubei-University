@@ -1,0 +1,153 @@
+[{
+    "id": 1,
+    "title": "趣味知识游园会",
+    "date": "2025-12-7",
+    "location": "求索广场",
+    "image": "/img/portrait/activity/趣味知识游园会/ea88e87663546ef9833a40062e63d0b5.jpg",
+    "description": "#趣味知识游园会（武昌校区）圆满结束#",
+    "content": "冬阳裹着软风，暖意裹满校园<br>2025年12月7日<br>我们围聚在湖北大学武昌校区<br>赴一场知识与趣味撞个满怀的冬日之约<br><br>趣味知识游园会/庆祝<br>妙趣横生的互动闯关，惊喜连连的知识探秘<br>在游园中启迪智慧，在欢笑中领略科创奇趣/花朵脸<br><br><div class='image-gallery'><img src='/img/portrait/activity/趣味知识游园会/ea88e87663546ef9833a40062e63d0b5.jpg' alt='趣味知识游园会'><img src='/img/portrait/activity/趣味知识游园会/a07f8d615cc091786630cafa5e6bdd97.jpg' alt='趣味知识游园会'><img src='/img/portrait/activity/趣味知识游园会/367cd57734769398058c21ee267fb34f.jpg' alt='趣味知识游园会'><img src='/img/portrait/activity/趣味知识游园会/320bc9ab50af65a0d302c77069629812.jpg' alt='趣味知识游园会'></div>",
+    "organizer": "学术科技部",
+    "personInCharge": "张芸、白睿涵、艾文婧、熊瑞祺、彭昕悦"
+  },
+  {
+    "id": 2,
+    "title": "科技节开幕式",
+    "date": "2025-11-14",
+    "location": "湖北大学武昌校区思睿厅",
+    "image": "/img/portrait/activity/科技节开幕式/image.png",
+    "description": "以智汇启青春 以创享赴未来\n探索号角已鸣，创新火花正燃\n湖北大学第二十九届大学生科技节即将启幕\n这是一场专属于湖大人的科创成长嘉年华\n在这里，创新不是口号，是触手可及的真实：\n本校优秀学子分享科研心路\n“挑战杯”获奖大佬亲授科创项目核心思路\n观摩前沿科技项目，触摸学科发展脉搏\n科研专家辅导报告，为学术进阶添砖加瓦\n用智慧点燃创新火种，以创造奔赴青春未来\n湖大青年，这场科创盛宴，等你共赴",
+    "content": "以智汇启青春 以创享赴未来\n探索号角已鸣，创新火花正燃\n湖北大学第二十九届大学生科技节即将启幕\n这是一场专属于湖大人的科创成长嘉年华\n在这里，创新不是口号，是触手可及的真实：\n本校优秀学子分享科研心路\n“挑战杯”获奖大佬亲授科创项目核心思路\n观摩前沿科技项目，触摸学科发展脉搏\n科研专家辅导报告，为学术进阶添砖加瓦\n用智慧点燃创新火种，以创造奔赴青春未来\n湖大青年，这场科创盛宴，等你共赴<br><br><div class='image-gallery'><img src='/img/portrait/activity/科技节开幕式/image.png' alt='科技节开幕式'><img src='/img/portrait/activity/科技节开幕式/6a31ab8c2ecb721ec9a5623336f1e6ff.png' alt='科技节开幕式'><img src='/img/portrait/activity/科技节开幕式/8c74cd5facbc82f4ac497783ff41bc6e.jpeg' alt='科技节开幕式'><img src='/img/portrait/activity/科技节开幕式/70ef846bda67df8337b9baacbc6fc9ff.png' alt='科技节开幕式'></div>",
+    "organizer": "学术科技部",
+    "personInCharge": "张芸、白睿涵、艾文婧、熊瑞祺、彭昕悦"
+  },
+  {
+    "id": 3,
+    "title": "校运会",
+    "date": "2023-11-05",
+    "location": "学校田径场",
+    "image": "🏃‍♂️",
+    "description": "校运会是学校规模最大的体育赛事，设有田径、球类、趣味运动等多个项目。全校师生积极参与，展现了团结协作、奋勇拼搏的精神风貌。",
+    "organizer": "公共关系部",
+    "personInCharge": "王五"
+  },
+  {
+    "id": 4,
+    "title": "学习经验交流会",
+    "date": "2023-12-01",
+    "location": "图书馆报告厅",
+    "image": "💡",
+    "description": "学习经验交流会邀请了学校的优秀学生代表分享他们的学习方法和经验，帮助同学们提高学习效率，掌握科学的学习方法。",
+    "organizer": "学术科技部",
+    "personInCharge": "赵六"
+  },
+  {
+    "id": 5,
+    "title": "宿舍文化节",
+    "date": "2024-03-15",
+    "location": "学生宿舍区",
+    "image": "🏠",
+    "description": "宿舍文化节旨在丰富学生的宿舍生活，增强宿舍成员之间的凝聚力。活动包括宿舍装饰大赛、趣味运动会、才艺展示等。",
+    "organizer": "公共权益部",
+    "personInCharge": "孙七"
+  },
+  {
+    "id": 6,
+    "title": "公益义卖活动",
+    "date": "2024-04-20",
+    "location": "学校食堂门口",
+    "image": "🤝",
+    "description": "公益义卖活动是学生会组织的一项公益活动，通过义卖学生捐赠的物品筹集善款，用于帮助贫困地区的儿童和学校。",
+    "organizer": "公共关系部",
+    "personInCharge": "周八"
+  },
+  {
+    "id": 7,
+    "title": "辩论赛",
+    "date": "2024-05-10",
+    "location": "教学楼报告厅",
+    "image": "🗣️",
+    "description": "辩论赛是学校的传统学术活动，旨在提高学生的思辨能力和表达能力。各学院派出代表队参加，辩论话题涵盖社会热点和学术问题。",
+    "organizer": "学术科技部",
+    "personInCharge": "吴九"
+  },
+  {
+    "id": 8,
+    "title": "科技节",
+    "date": "2024-06-15",
+    "location": "科技楼",
+    "image": "🔬",
+    "description": "科技节展示了学生的科技创新成果，包括机器人比赛、科技创新项目展览等，激发学生的科学探索精神。",
+    "organizer": "学术科技部",
+    "personInCharge": "郑十"
+  },
+  {
+    "id": 9,
+    "title": "书法比赛",
+    "date": "2024-07-20",
+    "location": "艺术楼",
+    "image": "✍️",
+    "description": "书法比赛展示了学生的书法艺术才华，分为软笔和硬笔两个类别，邀请专业评委进行评审。",
+    "organizer": "文化工作部",
+    "personInCharge": "冯十一"
+  },
+  {
+    "id": 10,
+    "title": "篮球联赛",
+    "date": "2024-08-05",
+    "location": "篮球场",
+    "image": "🏀",
+    "description": "篮球联赛是学校最受欢迎的体育活动之一，各学院篮球队激烈角逐，展现了学生的体育精神和团队合作能力。",
+    "organizer": "公共关系部",
+    "personInCharge": "陈十二"
+  },
+  {
+    "id": 11,
+    "title": "摄影展",
+    "date": "2024-09-15",
+    "location": "图书馆",
+    "image": "📷",
+    "description": "摄影展展示了学生拍摄的优秀摄影作品，主题涵盖校园生活、自然风光、社会现象等多个方面。",
+    "organizer": "宣传部",
+    "personInCharge": "褚十三"
+  },
+  {
+    "id": 12,
+    "title": "志愿者招募活动",
+    "date": "2024-10-20",
+    "location": "食堂门口",
+    "image": "🤲",
+    "description": "志愿者招募活动旨在为学校各项活动招募志愿者，培养学生的志愿服务精神和社会责任感。",
+    "organizer": "秘书处",
+    "personInCharge": "卫十四"
+  },
+  {
+    "id": 13,
+    "title": "演讲比赛",
+    "date": "2024-11-05",
+    "location": "学术报告厅",
+    "image": "🎤",
+    "description": "演讲比赛旨在提高学生的演讲能力和表达能力，主题围绕校园生活和社会热点展开。",
+    "organizer": "文化工作部",
+    "personInCharge": "蒋十五"
+  },
+  {
+    "id": 14,
+    "title": "环保知识竞赛",
+    "date": "2024-12-01",
+    "location": "教学楼",
+    "image": "🌱",
+    "description": "环保知识竞赛旨在提高学生的环保意识，普及环保知识，推动校园环保活动的开展。",
+    "organizer": "公共权益部",
+    "personInCharge": "沈十六"
+  },
+  {
+    "id": 15,
+    "title": "元旦晚会",
+    "date": "2025-01-01",
+    "location": "学校大礼堂",
+    "image": "🎉",
+    "description": "元旦晚会是学校辞旧迎新的重要活动，为全校师生带来精彩的文艺节目和新年祝福。",
+    "organizer": "文化工作部",
+    "personInCharge": "韩十七"
+  }
+]
